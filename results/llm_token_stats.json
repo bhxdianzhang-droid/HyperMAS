@@ -1,0 +1,17 @@
+{
+  "calls": 107733,
+  "api_calls": 69127,
+  "disk_cache_hits": 38606,
+  "prompt_tokens": 37882271,
+  "completion_tokens": 28229988,
+  "total_tokens": 66112259,
+  "api_cache_hit_tokens": 4380729,
+  "errors": 0,
+  "sqlite_cache_totals": {
+    "unique_cached_llm_calls": 294516,
+    "prompt_tokens": 90291138,
+    "completion_tokens": 58955624,
+    "total_tokens": 149246762,
+    "api_cache_hit_tokens": 5500256
+  }
+}

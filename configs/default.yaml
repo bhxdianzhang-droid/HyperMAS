@@ -1,0 +1,77 @@
+seed: 42
+device: cpu
+
+llm:
+  model: deepseek-flash
+  base_url: https://api.deepseek.com
+  max_concurrency: 40
+  timeout_seconds: 90.0
+  max_retries: 5
+  cache_path: cache/llm_cache.sqlite3
+
+embedding:
+  model_path: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+  device: cpu
+
+hypergraph:
+  num_proposers: 2
+  top_k: 2
+  s_max: 3
+  max_skills_per_query: 1
+  selector_hidden_dim: 128
+  selector_pos_dim: 64
+  selector_temperature: 1.0
+  node_hidden_dim: 128
+  aff_hidden_dim: 128
+  use_group_attention: true
+  use_bilinear_selector: true
+  use_tool_sandbox: true
+
+distillation:
+  trigger_every: 40
+  lambda_d: 0.035
+  mu_d: 0.12
+  tau_d: 0.50
+  min_occurrences: 2
+  max_skill_words: 200
+  rolling_window: 24
+  min_eval_before_retire: 8
+  tau_off: 0.65
+
+inference:
+  tau_a: 0.55
+  tau_b: 0.60
+  verifier_hidden_dim: 128
+  verifier_temperature: 1.0
+  use_calibrated_verifier: true
+  use_intrinsic_signals: true
+
+training:
+  lr: 0.0003
+  lambda_entropy: 0.01
+  lambda_cost: 0.025
+  mu_explicit_edge: 0.03
+  use_ema_advantage: true
+  grad_clip: 1.0
+  phase1_steps:
+    math: 120
+    code: 96
+    knowledge: 144
+  phase2_steps:
+    math: 120
+    code: 96
+    knowledge: 144
+  val_size:
+    math: 60
+    code: 48
+    knowledge: 72
+
+evaluation:
+  gsm8k_limit: 0
+  multiarith_limit: 0
+  svamp_limit: 0
+  aqua_limit: 0
+  humaneval_limit: 0
+  mmlu_limit: 570
+  mbpp_ood_limit: 150

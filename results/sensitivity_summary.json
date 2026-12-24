@@ -1,0 +1,1163 @@
+{
+  "top_k": {
+    "1": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 109,
+        "accuracy": 90.83,
+        "accuracy_ci95": [
+          85.83,
+          95.83
+        ],
+        "avg_tokens": 5430.8,
+        "avg_tokens_k": 5.43,
+        "avg_compact_k": 0.76,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 9.42,
+        "avg_explicit_edges": 1.95,
+        "edges_ci95": [
+          1.55,
+          2.35
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 16.0,
+        "fallback_rate_all": 10.0,
+        "skill_success_rate": 98.4,
+        "wall_seconds": 117.5
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 111,
+        "accuracy": 92.5,
+        "accuracy_ci95": [
+          87.5,
+          96.67
+        ],
+        "avg_tokens": 6917.3,
+        "avg_tokens_k": 6.92,
+        "avg_compact_k": 1.29,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.92,
+        "avg_explicit_edges": 1.77,
+        "edges_ci95": [
+          1.3833,
+          2.1583
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 33.7,
+        "fallback_rate_all": 23.3,
+        "skill_success_rate": 98.2,
+        "wall_seconds": 169.38
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          93.31,
+          99.17
+        ],
+        "avg_tokens": 2964.3,
+        "avg_tokens_k": 2.96,
+        "avg_compact_k": 0.72,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.47,
+        "avg_explicit_edges": 1.19,
+        "edges_ci95": [
+          0.925,
+          1.4917
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 51.5,
+        "fallback_rate_all": 41.7,
+        "skill_success_rate": 97.9,
+        "wall_seconds": 87.83
+      }
+    },
+    "2": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 111,
+        "accuracy": 92.5,
+        "accuracy_ci95": [
+          87.5,
+          96.67
+        ],
+        "avg_tokens": 5247.5,
+        "avg_tokens_k": 5.25,
+        "avg_compact_k": 0.78,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.98,
+        "avg_explicit_edges": 1.38,
+        "edges_ci95": [
+          1.0917,
+          1.6667
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 18.7,
+        "fallback_rate_all": 11.7,
+        "skill_success_rate": 98.4,
+        "wall_seconds": 112.48
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 7096.2,
+        "avg_tokens_k": 7.1,
+        "avg_compact_k": 1.34,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.78,
+        "avg_explicit_edges": 1.6,
+        "edges_ci95": [
+          1.2665,
+          1.9335
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 34.9,
+        "fallback_rate_all": 24.2,
+        "skill_success_rate": 98.1,
+        "wall_seconds": 145.03
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2989.7,
+        "avg_tokens_k": 2.99,
+        "avg_compact_k": 0.74,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.33,
+        "avg_explicit_edges": 1.18,
+        "edges_ci95": [
+          0.9165,
+          1.4419
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 50.5,
+        "fallback_rate_all": 40.8,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 90.68
+      }
+    },
+    "3": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          95.83
+        ],
+        "avg_tokens": 5088.5,
+        "avg_tokens_k": 5.09,
+        "avg_compact_k": 0.78,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.64,
+        "avg_explicit_edges": 1.21,
+        "edges_ci95": [
+          0.975,
+          1.45
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 16.0,
+        "fallback_rate_all": 10.0,
+        "skill_success_rate": 93.7,
+        "wall_seconds": 129.73
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 6529.5,
+        "avg_tokens_k": 6.53,
+        "avg_compact_k": 1.33,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.26,
+        "avg_explicit_edges": 1.15,
+        "edges_ci95": [
+          0.925,
+          1.375
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 32.5,
+        "fallback_rate_all": 22.5,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 163.2
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2896.3,
+        "avg_tokens_k": 2.9,
+        "avg_compact_k": 0.72,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.05,
+        "avg_explicit_edges": 0.97,
+        "edges_ci95": [
+          0.7833,
+          1.175
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 48.5,
+        "fallback_rate_all": 39.2,
+        "skill_success_rate": 98.0,
+        "wall_seconds": 115.74
+      }
+    },
+    "4": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 111,
+        "accuracy": 92.5,
+        "accuracy_ci95": [
+          87.5,
+          96.67
+        ],
+        "avg_tokens": 4730.0,
+        "avg_tokens_k": 4.73,
+        "avg_compact_k": 0.79,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.43,
+        "avg_explicit_edges": 0.53,
+        "edges_ci95": [
+          0.4333,
+          0.6083
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 24.0,
+        "fallback_rate_all": 15.0,
+        "skill_success_rate": 96.5,
+        "wall_seconds": 151.39
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 115,
+        "accuracy": 95.83,
+        "accuracy_ci95": [
+          91.67,
+          99.17
+        ],
+        "avg_tokens": 5654.8,
+        "avg_tokens_k": 5.65,
+        "avg_compact_k": 1.38,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.85,
+        "avg_explicit_edges": 0.56,
+        "edges_ci95": [
+          0.4667,
+          0.65
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 36.1,
+        "fallback_rate_all": 25.0,
+        "skill_success_rate": 98.1,
+        "wall_seconds": 152.29
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2787.7,
+        "avg_tokens_k": 2.79,
+        "avg_compact_k": 0.71,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.09,
+        "avg_explicit_edges": 0.63,
+        "edges_ci95": [
+          0.5417,
+          0.725
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 54.6,
+        "fallback_rate_all": 44.2,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 110.38
+      }
+    },
+    "5": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 109,
+        "accuracy": 90.83,
+        "accuracy_ci95": [
+          85.83,
+          95.83
+        ],
+        "avg_tokens": 4609.8,
+        "avg_tokens_k": 4.61,
+        "avg_compact_k": 0.77,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.25,
+        "avg_explicit_edges": 0.51,
+        "edges_ci95": [
+          0.4167,
+          0.5917
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 21.3,
+        "fallback_rate_all": 13.3,
+        "skill_success_rate": 98.3,
+        "wall_seconds": 146.17
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 112,
+        "accuracy": 93.33,
+        "accuracy_ci95": [
+          88.33,
+          97.5
+        ],
+        "avg_tokens": 5728.2,
+        "avg_tokens_k": 5.73,
+        "avg_compact_k": 1.31,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.88,
+        "avg_explicit_edges": 0.56,
+        "edges_ci95": [
+          0.4667,
+          0.65
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 36.1,
+        "fallback_rate_all": 25.0,
+        "skill_success_rate": 98.1,
+        "wall_seconds": 177.64
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2754.8,
+        "avg_tokens_k": 2.75,
+        "avg_compact_k": 0.72,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 5.95,
+        "avg_explicit_edges": 0.62,
+        "edges_ci95": [
+          0.5333,
+          0.7083
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 53.6,
+        "fallback_rate_all": 43.3,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 124.4
+      }
+    }
+  },
+  "tau_d": {
+    "0.2": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 109,
+        "accuracy": 90.83,
+        "accuracy_ci95": [
+          85.83,
+          95.83
+        ],
+        "avg_tokens": 5179.8,
+        "avg_tokens_k": 5.18,
+        "avg_compact_k": 0.76,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.88,
+        "avg_explicit_edges": 1.37,
+        "edges_ci95": [
+          1.0833,
+          1.6583
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 17.3,
+        "fallback_rate_all": 10.8,
+        "skill_success_rate": 95.2,
+        "wall_seconds": 169.76
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 6965.5,
+        "avg_tokens_k": 6.97,
+        "avg_compact_k": 1.34,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.78,
+        "avg_explicit_edges": 1.59,
+        "edges_ci95": [
+          1.25,
+          1.925
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 33.7,
+        "fallback_rate_all": 23.3,
+        "skill_success_rate": 98.2,
+        "wall_seconds": 187.61
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2994.5,
+        "avg_tokens_k": 2.99,
+        "avg_compact_k": 0.76,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.24,
+        "avg_explicit_edges": 1.17,
+        "edges_ci95": [
+          0.9083,
+          1.4583
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 49.5,
+        "fallback_rate_all": 40.0,
+        "skill_success_rate": 98.0,
+        "wall_seconds": 110.09
+      }
+    },
+    "0.35": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          95.83
+        ],
+        "avg_tokens": 5139.2,
+        "avg_tokens_k": 5.14,
+        "avg_compact_k": 0.76,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.83,
+        "avg_explicit_edges": 1.36,
+        "edges_ci95": [
+          1.0667,
+          1.65
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 16.0,
+        "fallback_rate_all": 10.0,
+        "skill_success_rate": 95.2,
+        "wall_seconds": 145.96
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 113,
+        "accuracy": 94.17,
+        "accuracy_ci95": [
+          89.17,
+          98.33
+        ],
+        "avg_tokens": 7007.2,
+        "avg_tokens_k": 7.01,
+        "avg_compact_k": 1.39,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.62,
+        "avg_explicit_edges": 1.58,
+        "edges_ci95": [
+          1.2417,
+          1.925
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 32.5,
+        "fallback_rate_all": 22.5,
+        "skill_success_rate": 98.2,
+        "wall_seconds": 218.19
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          92.5,
+          99.17
+        ],
+        "avg_tokens": 2846.0,
+        "avg_tokens_k": 2.85,
+        "avg_compact_k": 0.78,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.14,
+        "avg_explicit_edges": 1.15,
+        "edges_ci95": [
+          0.8998,
+          1.4333
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 47.4,
+        "fallback_rate_all": 38.3,
+        "skill_success_rate": 98.0,
+        "wall_seconds": 131.14
+      }
+    },
+    "0.5": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          96.67
+        ],
+        "avg_tokens": 5149.9,
+        "avg_tokens_k": 5.15,
+        "avg_compact_k": 0.79,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 9.27,
+        "avg_explicit_edges": 1.44,
+        "edges_ci95": [
+          1.1581,
+          1.7335
+        ],
+        "skill_invocation_rate": 0.592,
+        "fallback_rate_given_inv": 14.1,
+        "fallback_rate_all": 8.3,
+        "skill_success_rate": 96.7,
+        "wall_seconds": 171.4
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 10009.1,
+        "avg_tokens_k": 10.01,
+        "avg_compact_k": 1.5,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 11.48,
+        "avg_explicit_edges": 3.02,
+        "edges_ci95": [
+          2.6333,
+          3.3833
+        ],
+        "skill_invocation_rate": 0.333,
+        "fallback_rate_given_inv": 25.0,
+        "fallback_rate_all": 8.3,
+        "skill_success_rate": 96.7,
+        "wall_seconds": 206.2
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          93.31,
+          99.17
+        ],
+        "avg_tokens": 2831.1,
+        "avg_tokens_k": 2.83,
+        "avg_compact_k": 0.72,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 5.97,
+        "avg_explicit_edges": 1.14,
+        "edges_ci95": [
+          0.8833,
+          1.4335
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 46.4,
+        "fallback_rate_all": 37.5,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 144.59
+      }
+    },
+    "0.65": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 109,
+        "accuracy": 90.83,
+        "accuracy_ci95": [
+          85.83,
+          95.83
+        ],
+        "avg_tokens": 5673.8,
+        "avg_tokens_k": 5.67,
+        "avg_compact_k": 0.77,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 10.41,
+        "avg_explicit_edges": 1.63,
+        "edges_ci95": [
+          1.3333,
+          1.9252
+        ],
+        "skill_invocation_rate": 0.525,
+        "fallback_rate_given_inv": 14.3,
+        "fallback_rate_all": 7.5,
+        "skill_success_rate": 90.7,
+        "wall_seconds": 196.81
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 115,
+        "accuracy": 95.83,
+        "accuracy_ci95": [
+          91.67,
+          99.17
+        ],
+        "avg_tokens": 12845.1,
+        "avg_tokens_k": 12.85,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 15.44,
+        "avg_explicit_edges": 4.44,
+        "edges_ci95": [
+          4.3583,
+          4.5333
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 220.47
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          93.31,
+          99.17
+        ],
+        "avg_tokens": 3093.4,
+        "avg_tokens_k": 3.09,
+        "avg_compact_k": 0.8,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.56,
+        "avg_explicit_edges": 1.2,
+        "edges_ci95": [
+          0.9417,
+          1.475
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 53.6,
+        "fallback_rate_all": 43.3,
+        "skill_success_rate": 97.8,
+        "wall_seconds": 134.38
+      }
+    },
+    "0.8": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          96.67
+        ],
+        "avg_tokens": 9212.4,
+        "avg_tokens_k": 9.21,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 19.15,
+        "avg_explicit_edges": 3.15,
+        "edges_ci95": [
+          3.0667,
+          3.2667
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 184.12
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 115,
+        "accuracy": 95.83,
+        "accuracy_ci95": [
+          91.67,
+          99.17
+        ],
+        "avg_tokens": 12750.6,
+        "avg_tokens_k": 12.75,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 15.44,
+        "avg_explicit_edges": 4.44,
+        "edges_ci95": [
+          4.3583,
+          4.5333
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 200.6
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2942.3,
+        "avg_tokens_k": 2.94,
+        "avg_compact_k": 0.75,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 6.32,
+        "avg_explicit_edges": 1.73,
+        "edges_ci95": [
+          1.4248,
+          2.075
+        ],
+        "skill_invocation_rate": 0.633,
+        "fallback_rate_given_inv": 42.1,
+        "fallback_rate_all": 26.7,
+        "skill_success_rate": 97.7,
+        "wall_seconds": 121.53
+      }
+    }
+  },
+  "tau_a": {
+    "0.3": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          96.67
+        ],
+        "avg_tokens": 1584.5,
+        "avg_tokens_k": 1.58,
+        "avg_compact_k": 0.85,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 2.33,
+        "avg_explicit_edges": 0.14,
+        "edges_ci95": [
+          0.0833,
+          0.2083
+        ],
+        "skill_invocation_rate": 1.0,
+        "fallback_rate_given_inv": 14.2,
+        "fallback_rate_all": 14.2,
+        "skill_success_rate": 93.2,
+        "wall_seconds": 150.98
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 4546.3,
+        "avg_tokens_k": 4.55,
+        "avg_compact_k": 1.37,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 4.68,
+        "avg_explicit_edges": 0.38,
+        "edges_ci95": [
+          0.2917,
+          0.4669
+        ],
+        "skill_invocation_rate": 1.0,
+        "fallback_rate_given_inv": 37.5,
+        "fallback_rate_all": 37.5,
+        "skill_success_rate": 98.7,
+        "wall_seconds": 204.29
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2606.2,
+        "avg_tokens_k": 2.61,
+        "avg_compact_k": 0.75,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 5.48,
+        "avg_explicit_edges": 0.53,
+        "edges_ci95": [
+          0.4333,
+          0.6417
+        ],
+        "skill_invocation_rate": 0.992,
+        "fallback_rate_given_inv": 50.4,
+        "fallback_rate_all": 50.0,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 127.07
+      }
+    },
+    "0.45": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 108,
+        "accuracy": 90.0,
+        "accuracy_ci95": [
+          85.0,
+          95.0
+        ],
+        "avg_tokens": 2766.4,
+        "avg_tokens_k": 2.77,
+        "avg_compact_k": 0.79,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 4.24,
+        "avg_explicit_edges": 0.51,
+        "edges_ci95": [
+          0.3167,
+          0.7335
+        ],
+        "skill_invocation_rate": 0.9,
+        "fallback_rate_given_inv": 15.7,
+        "fallback_rate_all": 14.2,
+        "skill_success_rate": 94.5,
+        "wall_seconds": 133.65
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 112,
+        "accuracy": 93.33,
+        "accuracy_ci95": [
+          88.33,
+          97.5
+        ],
+        "avg_tokens": 4530.2,
+        "avg_tokens_k": 4.53,
+        "avg_compact_k": 1.4,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 4.57,
+        "avg_explicit_edges": 0.48,
+        "edges_ci95": [
+          0.325,
+          0.675
+        ],
+        "skill_invocation_rate": 0.958,
+        "fallback_rate_given_inv": 31.3,
+        "fallback_rate_all": 30.0,
+        "skill_success_rate": 98.7,
+        "wall_seconds": 185.81
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2739.6,
+        "avg_tokens_k": 2.74,
+        "avg_compact_k": 0.74,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 5.79,
+        "avg_explicit_edges": 0.64,
+        "edges_ci95": [
+          0.5083,
+          0.7833
+        ],
+        "skill_invocation_rate": 0.967,
+        "fallback_rate_given_inv": 52.6,
+        "fallback_rate_all": 50.8,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 116.43
+      }
+    },
+    "0.55": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 111,
+        "accuracy": 92.5,
+        "accuracy_ci95": [
+          87.5,
+          96.67
+        ],
+        "avg_tokens": 4996.8,
+        "avg_tokens_k": 5.0,
+        "avg_compact_k": 0.79,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 8.82,
+        "avg_explicit_edges": 1.36,
+        "edges_ci95": [
+          1.075,
+          1.6417
+        ],
+        "skill_invocation_rate": 0.625,
+        "fallback_rate_given_inv": 16.0,
+        "fallback_rate_all": 10.0,
+        "skill_success_rate": 96.8,
+        "wall_seconds": 140.3
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 114,
+        "accuracy": 95.0,
+        "accuracy_ci95": [
+          90.83,
+          98.33
+        ],
+        "avg_tokens": 6881.9,
+        "avg_tokens_k": 6.88,
+        "avg_compact_k": 1.43,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 7.5,
+        "avg_explicit_edges": 1.57,
+        "edges_ci95": [
+          1.2333,
+          1.9083
+        ],
+        "skill_invocation_rate": 0.692,
+        "fallback_rate_given_inv": 30.1,
+        "fallback_rate_all": 20.8,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 170.59
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 117,
+        "accuracy": 97.5,
+        "accuracy_ci95": [
+          94.17,
+          100.0
+        ],
+        "avg_tokens": 2812.8,
+        "avg_tokens_k": 2.81,
+        "avg_compact_k": 0.72,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 5.92,
+        "avg_explicit_edges": 1.12,
+        "edges_ci95": [
+          0.8583,
+          1.4
+        ],
+        "skill_invocation_rate": 0.808,
+        "fallback_rate_given_inv": 44.3,
+        "fallback_rate_all": 35.8,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 122.95
+      }
+    },
+    "0.7": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 110,
+        "accuracy": 91.67,
+        "accuracy_ci95": [
+          86.67,
+          96.67
+        ],
+        "avg_tokens": 8778.8,
+        "avg_tokens_k": 8.78,
+        "avg_compact_k": 0.74,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 17.88,
+        "avg_explicit_edges": 2.92,
+        "edges_ci95": [
+          2.7583,
+          3.1
+        ],
+        "skill_invocation_rate": 0.083,
+        "fallback_rate_given_inv": 30.0,
+        "fallback_rate_all": 2.5,
+        "skill_success_rate": 85.7,
+        "wall_seconds": 144.98
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 113,
+        "accuracy": 94.17,
+        "accuracy_ci95": [
+          90.0,
+          98.33
+        ],
+        "avg_tokens": 12759.4,
+        "avg_tokens_k": 12.76,
+        "avg_compact_k": 1.71,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 15.32,
+        "avg_explicit_edges": 4.4,
+        "edges_ci95": [
+          4.2833,
+          4.5167
+        ],
+        "skill_invocation_rate": 0.008,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 152.53
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          92.5,
+          99.17
+        ],
+        "avg_tokens": 4385.9,
+        "avg_tokens_k": 4.39,
+        "avg_compact_k": 0.81,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 9.66,
+        "avg_explicit_edges": 3.61,
+        "edges_ci95": [
+          3.3833,
+          3.8083
+        ],
+        "skill_invocation_rate": 0.117,
+        "fallback_rate_given_inv": 64.3,
+        "fallback_rate_all": 7.5,
+        "skill_success_rate": 100.0,
+        "wall_seconds": 95.17
+      }
+    },
+    "0.85": {
+      "mmlu": {
+        "benchmark": "mmlu",
+        "n": 120,
+        "correct": 109,
+        "accuracy": 90.83,
+        "accuracy_ci95": [
+          85.83,
+          95.83
+        ],
+        "avg_tokens": 9416.8,
+        "avg_tokens_k": 9.42,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 19.15,
+        "avg_explicit_edges": 3.15,
+        "edges_ci95": [
+          3.0667,
+          3.2667
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 176.95
+      },
+      "humaneval": {
+        "benchmark": "humaneval",
+        "n": 120,
+        "correct": 115,
+        "accuracy": 95.83,
+        "accuracy_ci95": [
+          91.67,
+          99.17
+        ],
+        "avg_tokens": 12773.1,
+        "avg_tokens_k": 12.77,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 15.44,
+        "avg_explicit_edges": 4.44,
+        "edges_ci95": [
+          4.3583,
+          4.5333
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 142.68
+      },
+      "gsm8k": {
+        "benchmark": "gsm8k",
+        "n": 120,
+        "correct": 116,
+        "accuracy": 96.67,
+        "accuracy_ci95": [
+          93.31,
+          99.17
+        ],
+        "avg_tokens": 4520.3,
+        "avg_tokens_k": 4.52,
+        "avg_compact_k": 0.0,
+        "token_reduction_pct": 0.0,
+        "avg_calls": 10.0,
+        "avg_explicit_edges": 4.0,
+        "edges_ci95": [
+          4.0,
+          4.0
+        ],
+        "skill_invocation_rate": 0.0,
+        "fallback_rate_given_inv": 0.0,
+        "fallback_rate_all": 0.0,
+        "skill_success_rate": 0.0,
+        "wall_seconds": 74.08
+      }
+    }
+  }
+}

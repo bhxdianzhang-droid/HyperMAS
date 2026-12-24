@@ -1,0 +1,17 @@
+[Unit]
+Description=HyperMAS Multi-Agent Collaborative Skill Inference Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__APP_USER__
+WorkingDirectory=__APP_DIR__
+EnvironmentFile=__APP_DIR__/.env
+ExecStart=__APP_DIR__/.venv/bin/hypermas --config configs/default.yaml --output results serve --host 127.0.0.1 --port __SERVICE_PORT__
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

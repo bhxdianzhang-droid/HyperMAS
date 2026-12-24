@@ -1,0 +1,215 @@
+{
+  "math": [
+    {
+      "skill_id": "math_s14_v1",
+      "domain": "math",
+      "topic_cluster": "math",
+      "roles": [
+        "CodeCalculator",
+        "Decomposer",
+        "Solver"
+      ],
+      "hyperedges": [
+        [
+          "CodeCalculator",
+          "Decomposer",
+          "Solver"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 30,
+      "mean_utility": 0.9474,
+      "mean_explicit_cost_k": 4.75,
+      "mean_compact_cost_k": 0.93,
+      "template": "**Procedure:** Act in order: CodeCalculator → Decomposer → Solver, then reconcile.\n\n1. **CodeCalculator** first: translate the query into explicit variables/equations, compute with code (or stepwise arithmetic), and emit a numeric result tagged `RESULT:` / `[Final answer]`.\n2. **Decomposer** next: restate variables, constraints, and units; derive each quantity step by step and state the final value, checking unit consistency and that stated relations hold.\n3. **Solver** last: independently re-derive the same quantities in plain mathematical prose, showing each substitution and the final value.\n\n**Verification criterion:** All three roles must arrive at the same final numeric answer; if they agree, report it (optionally noting agreement). Any discrepancy requires recomputation before answering.\n\n**Output format:** End with the final numeric answer on its own line as `[Final answer] <value>`, preceded by a concise derivation (variables, equations, arithmetic) and, where useful, a brief check that the result satisfies the original constraints."
+    },
+    {
+      "skill_id": "math_s17_v1",
+      "domain": "math",
+      "topic_cluster": "math",
+      "roles": [
+        "Decomposer",
+        "Solver",
+        "Verifier"
+      ],
+      "hyperedges": [
+        [
+          "Decomposer",
+          "Solver",
+          "Verifier"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 23,
+      "mean_utility": 0.9474,
+      "mean_explicit_cost_k": 4.49,
+      "mean_compact_cost_k": 0.62,
+      "template": "**Procedure:**  \n1. **Decomposer** acts first: parse the query, define variables/quantities, state each relation or equation, and compute the requested result step by step.  \n2. **Solver** independently derives the same quantities and result, showing each arithmetic step.  \n3. **Verifier** checks both proposals by back-substitution into the original relations, confirms units, positivity, integrality where required, and that all stated comparisons are satisfied; it must confirm agreement or resolve discrepancies.  \n4. **Joint check:** Decomposer, Solver, and Verifier must converge on one consistent result before output.  \n\n**Verification criterion:** Every relation is re-evaluated from the final values, the total/answer is recomputed, and boundary/unit conditions hold; both proposals agree.  \n\n**Output format:** Present the final answer with a concise step-by-step derivation (variables/relations, calculations, and a back-check), ending with the final numeric answer clearly stated."
+    },
+    {
+      "skill_id": "math_s34_v1",
+      "domain": "math",
+      "topic_cluster": "math",
+      "roles": [
+        "Decomposer",
+        "Solver",
+        "Verifier"
+      ],
+      "hyperedges": [
+        [
+          "Decomposer",
+          "Solver",
+          "Verifier"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 15,
+      "mean_utility": 0.9592,
+      "mean_explicit_cost_k": 4.62,
+      "mean_compact_cost_k": 0.58,
+      "template": "**Procedure:**  \n1. **Decomposer** acts first: parse the query, define variables/units, and produce a step-by-step derivation ending in a candidate final answer.  \n2. **Solver** independently derives the answer from the query, showing intermediate calculations and a candidate final answer.  \n3. **Verifier** acts last: recompute key steps, check units/boundaries, and confirm agreement between Decomposer and Solver via back-substitution or an equivalent consistency check.  \n4. **Verification criterion:** Accept only if both proposals agree and back-substitution/consistency checks confirm the result with no arithmetic, unit, or boundary errors.  \n5. **Output format:** Provide a concise final explanation of the calculation, then state the final answer explicitly (e.g., “[Final answer] <value>”)."
+    }
+  ],
+  "code": [
+    {
+      "skill_id": "code_s9_v1",
+      "domain": "code",
+      "topic_cluster": "code",
+      "roles": [
+        "Implementer",
+        "Planner",
+        "Reviewer"
+      ],
+      "hyperedges": [
+        [
+          "Implementer",
+          "Planner",
+          "Reviewer"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 15,
+      "mean_utility": 0.7576,
+      "mean_explicit_cost_k": 9.68,
+      "mean_compact_cost_k": 1.26,
+      "template": "**Procedure:** The Implementer acts first, producing a complete, runnable solution with a docstring and handling obvious edge cases. The Planner then reviews it, states the algorithm and complexity, identifies behavioral equivalences or ambiguities, and proposes refinements or an alternative implementation. The Reviewer then reconciles both, merging the strongest guards and clearest logic into one final version, and verifies it against the stated requirements. The joint (Implementer, Planner, Reviewer) hyperedge represents this consensus merge: all three roles converge on a single artifact.\n\n**Verification criterion:** The final code must satisfy the original docstring exactly, preserve order and duplicates where relevant, handle boundary/empty/None inputs safely, and avoid subtle semantic traps (e.g., anchoring, zero-division, type checks). The Reviewer confirms the merged version is behaviorally correct and self-consistent.\n\n**Output format:** Return only the final code block—a single function with a concise docstring, no commentary, no test harness, and no alternative proposals."
+    },
+    {
+      "skill_id": "code_s5_v1",
+      "domain": "code",
+      "topic_cluster": "code",
+      "roles": [
+        "Planner",
+        "Reviewer",
+        "Tester"
+      ],
+      "hyperedges": [
+        [
+          "Planner",
+          "Reviewer",
+          "Tester"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 9,
+      "mean_utility": 0.8261,
+      "mean_explicit_cost_k": 8.7,
+      "mean_compact_cost_k": 1.85,
+      "template": "**Procedure:** Act in strict order: Planner → Reviewer → Tester, then emit the final answer.\n\n1. **Planner** produces a complete candidate implementation plus a short specification: contract, algorithm, complexity, and edge cases (empty input, single element, zero/negative, boundary values). Where multiple proposals exist, merge them and note behavioral equivalence.\n\n2. **Reviewer** independently re-derives the implementation, checks correctness against the contract, and hardens it: input-type validation, explicit error raising for invalid arguments, and avoidance of subtle pitfalls (e.g., anchoring/terminator semantics, shadowed built-ins). The Reviewer's version supersedes the Planner's when it is stricter or safer.\n\n3. **Tester** writes the implementation and exercises it with assertions covering normal cases, boundary cases, and degenerate inputs; all assertions must pass.\n\n**Verification criterion:** The final code must satisfy every normal and boundary assertion, handle empty/degenerate inputs without crashing, and raise clear errors on invalid types or ranges. Reviewer hardening is retained unless it breaks a test.\n\n**Output format:** A single fenced Python code block containing the final function with a docstring; no extra commentary."
+    },
+    {
+      "skill_id": "code_s15_v1",
+      "domain": "code",
+      "topic_cluster": "code",
+      "roles": [
+        "Planner",
+        "Reviewer",
+        "Synthesizer"
+      ],
+      "hyperedges": [
+        [
+          "Planner",
+          "Reviewer",
+          "Synthesizer"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 7,
+      "mean_utility": 0.8182,
+      "mean_explicit_cost_k": 8.42,
+      "mean_compact_cost_k": 2.48,
+      "template": "**Coordination procedure**\n\n1. **Planner** acts first: restate the specification, choose an approach, and state invariants, complexity, and edge cases (empty input, duplicates, non-matching characters, ordering).\n2. **Reviewer** acts second: produce a concrete candidate implementation, then verify it against the Planner's invariants and edge cases; note any corrections, guards, or merges needed.\n3. **Synthesizer** acts third: produce a clean, minimal implementation consistent with the reviewed candidate, preserving the required signature and docstring.\n4. **Joint (Planner, Reviewer, Synthesizer)** pass: reconcile the three outputs into the final answer, keeping the Reviewer's correctness guards and the Synthesizer's simplicity.\n\n**Verification criterion:** the final artifact must satisfy every invariant stated by the Planner, handle the enumerated edge cases, preserve the original signature and stated semantics, and contain no behavior beyond the specification.\n\n**Output format:** a single fenced code block containing the complete, runnable implementation (imports included), with a docstring matching the requested behavior; no extra commentary outside the block."
+    }
+  ],
+  "knowledge": [
+    {
+      "skill_id": "knowledge_s88_v1",
+      "domain": "knowledge",
+      "topic_cluster": "mmlu_history_gov",
+      "roles": [
+        "CrossChecker",
+        "Retriever",
+        "Specialist"
+      ],
+      "hyperedges": [
+        [
+          "CrossChecker",
+          "Retriever",
+          "Specialist"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 6,
+      "mean_utility": 1.0,
+      "mean_explicit_cost_k": 5.93,
+      "mean_compact_cost_k": 0.81,
+      "template": "**Procedure:** Act in the order CrossChecker → Retriever → Specialist. The CrossChecker first analyzes the query, identifies the correct option, and explicitly eliminates each distractor, flagging wording traps, negations, or scope mismatches. The Retriever then independently produces the supporting rationale and selects the answer. The Specialist synthesizes both into a concise, authoritative justification and confirms the same option. Verification criterion: all three roles must converge on the identical answer choice, with every distractor explicitly ruled out and no unresolved wording or negation ambiguity; any disagreement requires re-checking before finalizing. Output format: state the selected option letter and its term in bold, followed by a brief explanation of why it fits and why the remaining options do not."
+    },
+    {
+      "skill_id": "knowledge_s105_v1",
+      "domain": "knowledge",
+      "topic_cluster": "mmlu_medicine",
+      "roles": [
+        "CrossChecker",
+        "Retriever",
+        "Specialist"
+      ],
+      "hyperedges": [
+        [
+          "CrossChecker",
+          "Retriever",
+          "Specialist"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 6,
+      "mean_utility": 1.0,
+      "mean_explicit_cost_k": 4.92,
+      "mean_compact_cost_k": 1.72,
+      "template": "**Coordination Procedure**\n\n1. **Order:** Retriever and Specialist independently analyze the query first; CrossChecker then reconciles their outputs and issues the final answer. (CrossChecker may also act first when it already holds the decisive check.)\n\n2. **Role outputs:**\n   - **Retriever:** Extract the key facts/constraints from the query and identify the best-supported option, citing the relevant mechanism or evidence.\n   - **Specialist:** Independently reason to the same decision, ruling out distractors by explaining why each is inconsistent.\n   - **CrossChecker:** Compare both proposals, confirm agreement, and explicitly scan for negation, EXCEPT qualifiers, or wording traps; flag any distractor that superficially fits.\n\n3. **Verification criterion:** Proceed only when Retriever and Specialist converge on the same option and CrossChecker confirms no negation/wording trap and that all alternatives are excluded on substantive grounds. If they diverge, CrossChecker resolves by evidence.\n\n4. **Output format:** A concise justification naming the correct option and why distractors fail, ending with the explicit label `[Final answer] <letter>`."
+    },
+    {
+      "skill_id": "knowledge_s9_v1",
+      "domain": "knowledge",
+      "topic_cluster": "mmlu_law_phil",
+      "roles": [
+        "Eliminator",
+        "Retriever",
+        "Specialist"
+      ],
+      "hyperedges": [
+        [
+          "Eliminator",
+          "Retriever",
+          "Specialist"
+        ]
+      ],
+      "executor_model": "flash-low",
+      "occurrences": 6,
+      "mean_utility": 0.875,
+      "mean_explicit_cost_k": 6.66,
+      "mean_compact_cost_k": 0.73,
+      "template": "**Procedure:**  \n1. **Eliminator acts first:** Test each option/claim against the query, explicitly rejecting distractors and noting why each fails or is incomplete; identify the surviving candidate(s).  \n2. **Retriever acts second:** Independently gather the decisive definition, rule, or factual criterion from authoritative knowledge and state which option it supports.  \n3. **Specialist acts third:** Re-derive the answer from domain principles, checking the Eliminator’s exclusions and the Retriever’s evidence for consistency; flag any conflict.  \n4. **Joint verification:** Accept an answer only when the Eliminator’s elimination, the Retriever’s evidence, and the Specialist’s principled reasoning converge on the same option; if they diverge, re-check the disputed claim before finalizing.  \n5. **Output format:** Give the selected option letter/label, then a concise justification citing the decisive criterion and briefly explaining why rejected alternatives fail."
+    }
+  ]
+}

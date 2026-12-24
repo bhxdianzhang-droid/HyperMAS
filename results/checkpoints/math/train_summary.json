@@ -1,0 +1,149 @@
+{
+  "domain": "math",
+  "phase1_queries": 120,
+  "phase2_queries": 120,
+  "val_queries": 60,
+  "phase1_tokens": 910898,
+  "phase2_tokens": 419196,
+  "extract_calls": 36,
+  "extract_tokens": 62113,
+  "total_wall_seconds": 299.84,
+  "skill_bank_summary": {
+    "active_skills": 36,
+    "total_created": 36,
+    "deactivated": 0,
+    "redistilled": 0,
+    "median_occurrences": 4
+  },
+  "verifier_stats": {
+    "loss": 0.12411493062973022,
+    "n": 97.0,
+    "pos": 93.0,
+    "neg": 4.0,
+    "val_samples": 50,
+    "cal_temperature": 1.7723,
+    "cal_bias": 0.1522
+  },
+  "evolution_curve": [
+    {
+      "stage": 1,
+      "phase": 1,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 4.5,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 7870.6,
+      "active_skills": 0
+    },
+    {
+      "stage": 2,
+      "phase": 1,
+      "accuracy": 100.0,
+      "avg_explicit_edges": 4.5,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 7276.0,
+      "active_skills": 0
+    },
+    {
+      "stage": 3,
+      "phase": 1,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 4.45,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 7822.4,
+      "active_skills": 0
+    },
+    {
+      "stage": 4,
+      "phase": 1,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 4.7,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 8566.0,
+      "active_skills": 0
+    },
+    {
+      "stage": 5,
+      "phase": 1,
+      "accuracy": 90.0,
+      "avg_explicit_edges": 4.05,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 7155.1,
+      "active_skills": 0
+    },
+    {
+      "stage": 6,
+      "phase": 1,
+      "accuracy": 100.0,
+      "avg_explicit_edges": 4.4,
+      "skill_invocation_rate": 0.0,
+      "fallback_rate": 100.0,
+      "avg_tokens": 6854.7,
+      "active_skills": 0
+    },
+    {
+      "stage": 7,
+      "phase": 2,
+      "accuracy": 90.0,
+      "avg_explicit_edges": 1.7,
+      "skill_invocation_rate": 0.65,
+      "fallback_rate": 38.5,
+      "avg_tokens": 4168.9,
+      "active_skills": 31
+    },
+    {
+      "stage": 8,
+      "phase": 2,
+      "accuracy": 90.0,
+      "avg_explicit_edges": 0.95,
+      "skill_invocation_rate": 0.95,
+      "fallback_rate": 73.7,
+      "avg_tokens": 4031.9,
+      "active_skills": 31
+    },
+    {
+      "stage": 9,
+      "phase": 2,
+      "accuracy": 100.0,
+      "avg_explicit_edges": 1.15,
+      "skill_invocation_rate": 0.85,
+      "fallback_rate": 47.1,
+      "avg_tokens": 3089.9,
+      "active_skills": 32
+    },
+    {
+      "stage": 10,
+      "phase": 2,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 0.9,
+      "skill_invocation_rate": 0.85,
+      "fallback_rate": 52.9,
+      "avg_tokens": 2955.6,
+      "active_skills": 32
+    },
+    {
+      "stage": 11,
+      "phase": 2,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 1.4,
+      "skill_invocation_rate": 0.8,
+      "fallback_rate": 62.5,
+      "avg_tokens": 3651.4,
+      "active_skills": 34
+    },
+    {
+      "stage": 12,
+      "phase": 2,
+      "accuracy": 95.0,
+      "avg_explicit_edges": 1.35,
+      "skill_invocation_rate": 0.75,
+      "fallback_rate": 20.0,
+      "avg_tokens": 3062.1,
+      "active_skills": 34
+    }
+  ]
+}

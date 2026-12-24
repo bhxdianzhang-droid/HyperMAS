@@ -1,0 +1,10 @@
+services:
+  hypermas:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results
+      - ./cache:/app/cache
+    command: ["--help"]

@@ -1,0 +1,50 @@
+seed: 42
+device: cpu
+
+llm:
+  model: deepseek-flash
+  base_url: https://api.deepseek.com
+  max_concurrency: 24
+  timeout_seconds: 60.0
+  max_retries: 4
+  cache_path: cache/smoke_cache.sqlite3
+
+embedding:
+  model_path: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+  device: cpu
+
+hypergraph:
+  num_proposers: 2
+  top_k: 2
+  s_max: 3
+  max_skills_per_query: 1
+
+distillation:
+  trigger_every: 20
+  lambda_d: 0.04
+  mu_d: 0.12
+  tau_d: 0.50
+  min_occurrences: 2
+
+inference:
+  tau_a: 0.55
+  tau_b: 0.60
+
+training:
+  lr: 0.0003
+  lambda_entropy: 0.01
+  lambda_cost: 0.025
+  mu_explicit_edge: 0.03
+  phase1_steps:
+    math: 24
+    code: 20
+    knowledge: 24
+  phase2_steps:
+    math: 24
+    code: 20
+    knowledge: 24
+  val_size:
+    math: 16
+    code: 14
+    knowledge: 16
